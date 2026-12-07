@@ -10,8 +10,6 @@ Small, working demos of the kind of work I do: turning raw process data into cle
 | [python-data-pipeline](python-data-pipeline/) | Clean, flag outliers, aggregate and export a formatted Excel report from the command line | Python, pandas |
 | [pi-web-api-demo](pi-web-api-demo/) | Pull a tag's recorded values from PI Web API (or simulated data) and build a report | Python, requests, PI Web API |
 
-`profile/` holds my Upwork profile text and proposal templates.
-
 ## Quick start (Python demos)
 
 ```bash
